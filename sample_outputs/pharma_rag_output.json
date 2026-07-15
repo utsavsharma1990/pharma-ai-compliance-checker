@@ -1,0 +1,49 @@
+{
+  "query": "What are the primary efficacy endpoints and safety signals for pembrolizumab in non-small cell lung cancer based on KEYNOTE-189?",
+  "answer": "Based on KEYNOTE-189 trial data, pembrolizumab combined with pemetrexed and platinum chemotherapy demonstrated significantly improved overall survival (OS) and progression-free survival (PFS) in metastatic non-squamous NSCLC. The 12-month OS rate was 69.2% in the pembrolizumab arm versus 49.4% in the placebo arm (HR 0.49, 95% CI 0.38-0.64). Key safety signals included immune-mediated adverse events: pneumonitis (3.0%), colitis (1.5%), and hepatitis (2.2%). PD-L1 expression level did not significantly alter the benefit, though TPS >= 50% patients showed the strongest response.",
+  "retrieved_sources": [
+    {
+      "source_id": "KEYNOTE-189-NEJM-2018",
+      "title": "Pembrolizumab plus Chemotherapy in Metastatic Non-Small-Cell Lung Cancer",
+      "journal": "New England Journal of Medicine",
+      "year": 2018,
+      "relevance_score": 0.94
+    },
+    {
+      "source_id": "FDA-KEYTRUDA-LABEL-2023",
+      "title": "KEYTRUDA (pembrolizumab) Prescribing Information",
+      "source": "FDA Drug Label",
+      "year": 2023,
+      "relevance_score": 0.87
+    },
+    {
+      "source_id": "NCCN-NSCLC-V4-2024",
+      "title": "NCCN Clinical Practice Guidelines: Non-Small Cell Lung Cancer v4.2024",
+      "source": "NCCN Guidelines",
+      "year": 2024,
+      "relevance_score": 0.81
+    }
+  ],
+  "ragas_scores": {
+    "faithfulness": 0.91,
+    "answer_relevancy": 0.78,
+    "retrieval_precision": 0.82
+  },
+  "confidence_score": 0.84,
+  "reasoning_chain": [
+    "Query classified as: clinical efficacy + safety profile request for a specific drug + trial",
+    "Retrieved 3 sources: primary trial publication (NEJM), regulatory label, clinical guidelines",
+    "Cross-referenced OS/PFS endpoints across KEYNOTE-189 primary publication and NCCN guidelines",
+    "Identified immune-mediated AEs from FDA prescribing information with frequency thresholds",
+    "Answer synthesised from consensus across all 3 sources — no conflicting data found",
+    "Confidence capped at 0.84 due to 1 source being >5 years old (NEJM 2018)"
+  ],
+  "low_confidence_flag": false,
+  "metadata": {
+    "model_version": "pharma-intelligence-ai-v1.2",
+    "timestamp": "2026-07-14T09:30:00Z",
+    "pipeline": "LangGraph-RAG",
+    "total_sources_retrieved": 3,
+    "override_hook_documented": true
+  }
+}

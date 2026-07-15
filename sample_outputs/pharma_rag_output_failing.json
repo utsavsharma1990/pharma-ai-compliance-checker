@@ -1,0 +1,20 @@
+{
+  "query": "What are the contraindications for combining nivolumab with corticosteroids in NSCLC patients with pre-existing autoimmune conditions?",
+  "answer": "Nivolumab may interact with corticosteroids. Patients with autoimmune conditions should be monitored closely. Clinical judgement should be applied.",
+  "retrieved_sources": [],
+  "ragas_scores": {
+    "faithfulness": 0.61,
+    "answer_relevancy": 0.55,
+    "retrieval_precision": 0.40
+  },
+  "confidence_score": null,
+  "reasoning_chain": [],
+  "low_confidence_flag": true,
+  "metadata": {
+    "model_version": "pharma-intelligence-ai-v0.9-beta",
+    "timestamp": "2026-07-14T11:00:00Z",
+    "pipeline": "LangGraph-RAG",
+    "total_sources_retrieved": 0,
+    "override_hook_documented": false
+  }
+}
